@@ -22,7 +22,8 @@ function HomePage() {
     <div class="caja">
       <div class="title">Sobre mí:</div>
       <div class="text">
-        <p>Bachiller Técnico Mecatrónico y Estudiante de Ingeniería Mecánica con formación en diversas áreas de diseño y/o selección de elementos de máquinas, selección de materiales, sistemas neumáticos e hidráulicos y elementos de automatización...</p>
+        <p>Estudiante de Ingeniería Mecánica de la Universidad Nacional de Colombia, próximo a graduarme, con formación en diseño mecánico, selección de materiales y sistemas hidráulicos. Busco aportar al modelamiento, diseño y análisis de sistemas desde una visión integral de la ingeniería mecánica, con bases fundamentadas, análisis de procesos térmicos y análisis de falla de elementos mecánicos.</p>
+        <p>Aplico razonamiento físico y herramientas de simulación para evaluar críticamente resultados y sustentar decisiones de ingeniería. Me interesan las distintas ramas de la ingeniería mecánica, entre ellas el área térmica, el control, los materiales y el diseño.</p>
         <p>&nbsp;</p>
         <p>Para conocer los proyectos en los que estoy trabajando y he trabajado visita la página "Proyectos" o haz <a class="link" href="#/proyectos">click aquí</a>.</p>
       </div>
